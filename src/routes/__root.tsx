@@ -14,6 +14,7 @@ import { SITE_URL, COMPANY_NAME, BROKER_NAME, PHONE_TEL, EMAIL } from "@/lib/sit
 import { ChatWidget } from "@/components/site/ChatWidget";
 import { HashScroll } from "@/components/site/HashScroll";
 import { AnnouncementBar } from "@/components/site/AnnouncementBar";
+import { ApplyTopLine } from "@/components/site/ApplyTopLine";
 
 
 const structuredData = {
@@ -185,6 +186,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <ApplyTopLine />
       <AnnouncementBar />
       <Outlet />
       <HashScroll />
