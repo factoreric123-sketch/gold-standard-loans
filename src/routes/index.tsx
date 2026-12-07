@@ -70,8 +70,8 @@ function Index() {
       <RateTicker />
       <SiteNav />
       <main>
-        <FlipBanner />
         <Hero />
+        <FlipBanner />
         <ShouldIBuy />
         <LoanProgramUpdates />
         <Programs />
