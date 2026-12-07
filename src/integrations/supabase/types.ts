@@ -28,6 +28,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           content_html: string
@@ -64,6 +65,7 @@ export type Database = {
           sender: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -99,6 +101,7 @@ export type Database = {
           visitor_name: string | null
           visitor_phone: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -134,6 +137,7 @@ export type Database = {
           message: string | null
           phone: string
         }
+        ComputedFields: never
         Insert: {
           citizenship_status?: string | null
           created_at?: string
@@ -182,6 +186,7 @@ export type Database = {
           status: string
           timeline: string
         }
+        ComputedFields: never
         Insert: {
           arv?: string | null
           company?: string | null
@@ -241,6 +246,7 @@ export type Database = {
           signing_date: string
           signing_time: string
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -282,6 +288,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           approved?: boolean
@@ -307,15 +314,16 @@ export type Database = {
       tool_events: {
         Row: {
           created_at: string
-          detail: Json
+          detail: NonNullable<Json>
           event: string
           id: string
           page: string
           referrer: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          detail?: Json
+          detail?: NonNullable<Json>
           event: string
           id?: string
           page: string
@@ -323,7 +331,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          detail?: Json
+          detail?: NonNullable<Json>
           event?: string
           id?: string
           page?: string
@@ -338,6 +346,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -372,6 +381,7 @@ export type Database = {
           reviewed_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           company: string
